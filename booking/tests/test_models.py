@@ -144,7 +144,7 @@ class BookingTests(TestCase):
 
     def setUp(self):
         baker.make_recipe("booking.user", _quantity=15)
-        self.users = User.objects.all()
+        self.users = list(User.objects.order_by("id"))
         self.event_with_cost = baker.make_recipe("booking.future_EV")
 
     def test_event_spaces_left(self):
