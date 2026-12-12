@@ -507,29 +507,29 @@ sdist = { url = "https://files.pythonhosted.org/packages/2b/8f/77a4b8ec50c821193
 
 [[package]]
 name = "django"
-version = "6.1.3"
+version = "6.1.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "asgiref" },
     { name = "sqlparse" },
     { name = "tzdata", marker = "sys_platform == 'win32'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/55/79/49a609ea76ec51404b482932e33f1e6858946b920232c11b11a25bea3032/django-6.1.3.tar.gz", hash = "sha256:b5d2d9e35295065d13b1927b3f19a59bd119f737aa6299def14ccca1ae3c8c0d", size = 11306257, upload-time = "2026-11-03T15:21:26.142Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/24/ee/343918ea09635e6971a2ade48e3d5faf44a2fc26d5b2afc83aa818b66ecd/django-6.1.4.tar.gz", hash = "sha256:15426d60693e8d1cdeb73cbbb776a2222a6953cf9e16de32e303bd9581e3cbef", size = 11335413, upload-time = "2026-12-02T12:54:18.173Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/77/f2/adbe0352c6673f7b608724be5f69962c80ba1d06f8ed60fa4bfbec258b08/django-6.1.3-py3-none-any.whl", hash = "sha256:a0530e3fdac55d34ccc5893c36f6c57d7a7083064f3d414537e51473648b3290", size = 8424610, upload-time = "2026-11-03T15:21:19.64Z" },
+    { url = "https://files.pythonhosted.org/packages/5e/fa/9d178231a76bcfbf70335e39dabdb7ab78ab31ed8b88592c2e984fc7f506/django-6.1.4-py3-none-any.whl", hash = "sha256:941282c664a01ab88c5d895c53ddcd30bb171df880a8f21cae526823ee6ce57b", size = 8440762, upload-time = "2026-12-02T12:54:11.868Z" },
 ]
 
 [[package]]
 name = "django-allauth"
-version = "65.22.1"
+version = "65.23.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "asgiref" },
     { name = "django" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/20/d7/fd2e9622eeb6f2dffd005fc478a3de22e4bd9e91518dca33c145ce0f514b/django_allauth-65.22.1.tar.gz", hash = "sha256:b05e20b8f511066c97ed98491520a2ca0319ef16d7f27feed9f688cc6877a8ba", size = 2352989, upload-time = "2026-11-13T09:25:16.184Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bd/f9/669bb751d47183232beb6adaaa1833f4f8e39bfb5cd862c2336f5438aebf/django_allauth-65.23.1.tar.gz", hash = "sha256:58388ee5b48b35f55c1cee975ca29056f0566fad91713ed07a2ed9a1016694cd", size = 2365882, upload-time = "2026-12-04T03:59:22.123Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7e/15/f7bd5323ed1f83869f902033faa1630eb1d4e24d220ac5372e82f7600474/django_allauth-65.22.1-py3-none-any.whl", hash = "sha256:08f7a3ddbd5ff7f1000d685dee9c0678d0da2057e18bed473a6eb2de18bd04e4", size = 2116758, upload-time = "2026-11-13T09:25:13.281Z" },
+    { url = "https://files.pythonhosted.org/packages/ba/dc/f0c24c30efd0b0868b06010d959ae97d8be9833e63f09dfa79b8e75de0d2/django_allauth-65.23.1-py3-none-any.whl", hash = "sha256:b85dbf022452243caa888fd3cae2e03d651f4270b751fe93f2e1bac9bfaed1e6", size = 2126638, upload-time = "2026-12-04T03:59:17.758Z" },
 ]
 
 [[package]]
@@ -681,15 +681,15 @@ wheels = [
 
 [[package]]
 name = "django-ses"
-version = "4.9.1"
+version = "4.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "boto3" },
     { name = "django" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c9/7f/302be70d871ae32ffa95315f71977c3b55c17309a66af7c5efbba0429fc8/django_ses-4.9.1.tar.gz", hash = "sha256:6a477c1933a9c5f54fadc12b7d8df468eb7643405835b933a0ba7368c0663775", size = 80093, upload-time = "2026-11-19T19:32:54.253Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/42/7c/d9d7f5d90b15cb8f07df3cd26b8473559c7be69f6e467a2c75256c5300d3/django_ses-4.10.0.tar.gz", hash = "sha256:75dde2531947f9565651068a940ae95ad46f6312e119bf331920db8125aac44a", size = 87473, upload-time = "2026-12-04T22:55:10.031Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/67/0b/2bdb0f1b5b9a9f20f8e85bedeb3849a6cd5774d69da26eae40a68d468905/django_ses-4.9.1-py3-none-any.whl", hash = "sha256:df964fc522b9bd356d24bb8af2b44ec479ecab900df690a8589780453bc8876f", size = 41146, upload-time = "2026-11-19T19:32:52.449Z" },
+    { url = "https://files.pythonhosted.org/packages/e9/e1/3e53ef7e4a9cb3ccfa4811636b789a6f61496d7809f2976345f55bbfc2fd/django_ses-4.10.0-py3-none-any.whl", hash = "sha256:365fa1819e36a5e820dac78025e9b8c119f4cab91b3bd3d056027e8e9ea6959a", size = 45413, upload-time = "2026-12-04T22:55:08.647Z" },
 ]
 
 [package.optional-dependencies]
@@ -1373,8 +1373,8 @@ requires-dist = [
     { name = "delorean", specifier = "<=2.0.0" },
     { name = "dj-database-url", specifier = "<=3.1.2" },
     { name = "dj-static", specifier = "<=0.0.6" },
-    { name = "django", specifier = "<=6.1.3" },
-    { name = "django-allauth", specifier = "<=65.22.1" },
+    { name = "django", specifier = "<=6.1.4" },
+    { name = "django-allauth", specifier = "<=65.23.1" },
     { name = "django-bootstrap5", specifier = "<=26.4" },
     { name = "django-braces", specifier = "<=1.17.0" },
     { name = "django-classy-tags", specifier = "<=4.1.0" },
@@ -1387,7 +1387,7 @@ requires-dist = [
     { name = "django-htmx", specifier = ">=1.29.0" },
     { name = "django-object-actions", specifier = "<=5.1.2" },
     { name = "django-recaptcha", specifier = ">=4.1.0" },
-    { name = "django-ses", extras = ["events"], specifier = "<=4.9.1" },
+    { name = "django-ses", extras = ["events"], specifier = "<=4.10.0" },
     { name = "django-storages", specifier = "<=1.14.6" },
     { name = "django-suit", git = "https://github.com/rebkwok/django-suit.git?rev=v2" },
     { name = "dynamic-django-forms", specifier = "<=0.1.11" },
